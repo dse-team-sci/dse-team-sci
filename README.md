@@ -2,7 +2,6 @@
 
 <p align="center">
   <strong>Data-Driven Modeling and Computation for Science and Engineering Research Team</strong><br>
-  西安工程大学 · Xi'an Polytechnic University
 </p>
 
 <p align="center">
